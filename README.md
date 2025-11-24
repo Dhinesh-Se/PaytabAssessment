@@ -128,8 +128,6 @@ npm install
 npm start
 ```
 
-The React frontend will start on `http://localhost:3000`
-
 ## Default Credentials
 
 ### Super Admin
